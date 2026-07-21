@@ -6,7 +6,6 @@
       "Edit",
       "mcp__claude_ai_Context7__*",
       "mcp__playwright__*",
-      "mcp__plugin_context7_*",
       "Skill(update-config)",
       "WebFetch(domain:github.com)",
       "WebFetch(domain:registry.npmjs.org)",
