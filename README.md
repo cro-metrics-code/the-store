@@ -17,7 +17,7 @@ To checkout using the default test card, use the following details:
 
 ## Branch Use
 
-This branch is used for INSERT_USE_CASE_HERE
+This branch is used for [Coframe](https://app.coframe.com)
 
 ## Using the Project
 
